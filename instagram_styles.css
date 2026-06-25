@@ -1,0 +1,181 @@
+ .left{
+    width: 47vw;
+    height: 100vh;
+    /*border: 1px solid red;*/
+    float: left;
+    box-sizing: border-box;
+ }
+ .right{
+    width: 50vw;
+    height: 93vh;
+    /*border : 1px solid rgb(157, 157, 160);*/
+    float: right;
+    border-sizing: border-box;
+    border-left: 1px solid rgb(156, 155, 155);
+    
+ }
+ .left .slogan{
+    width: 25vw;
+    height: 25vh;
+    position: fixed;
+    top: 10vh;
+    left: 13vw;
+   
+ }
+ .left .slogan p{
+    font-size: xx-large;
+    font-weight: bold;
+ }
+ .left .slogan2{
+    width: 25vw;
+    height: 20vh;
+    position: fixed;
+    top: 21vh;
+    left: 13vw;
+   
+ }
+ .left .slogan2 p{
+    font-size: xx-large;
+    font-weight: bold;
+    color:red ;
+ }
+.left .kohli11{
+    width: 29vh;
+    height: 40vh;
+    position: fixed;
+    top:35vh;
+    left: 15vw;
+    z-index: 3;
+    
+}
+.left .kohli11 img{
+    width: 100%;
+    height: 100%;
+    border-radius: 15px;
+}
+.left .kohli22{
+   width: 26vh;
+   height: 36vh;
+   position: fixed;
+   top: 38vh;
+   left: 6vw;
+   z-index: 2;
+}
+.left .kohli22 img{
+   width: 100%;
+   height: 100%;
+   border-radius: 15px;
+   transform: rotate(-8deg);
+
+}
+.left .kohli33{
+   width: 26vh;
+   height: 36vh;
+   position: fixed;
+   top: 38vh;
+   left: 25vw;
+   z-index: 1;
+}
+.left .kohli33 img{
+   width: 100%;
+   height: 100%;
+   border-radius: 15px;
+   transform: rotate(8deg);
+}
+.left .insta{
+   width: 8vh;
+   height: v8h;
+   position: fixed;
+   top: 6vh;
+   left: 3vw;
+}
+.left .insta img{
+   width: 100%;
+   height: 100%;
+}
+.left .heart{
+   width: 10vh;
+   height: 10vh;
+   position: fixed;
+   top: 33vh;
+   left: 8vw;
+   z-index: 5;
+   transform: rotate(10deg);
+}
+.left .heart img{
+   width: 100%;
+   height: 100%;
+}
+.right .box{
+   width: 80vh;
+   height: 80vh;
+   /*border: 1px solid red;*/
+   margin-left: 3vw;
+   position: fixed;
+   top: 10vh;
+}
+.right .box p{
+   font-weight: bold;
+   font-size: x-large;
+}
+.right .box .textboxe [type=text]{
+   width: 90%;
+   height: 7vh;
+   margin-top: 20px;
+   border: 1px solid rgba(76, 76, 75, 0.5);
+   border-radius: 10px;
+   padding-left: 10px;
+}
+.right .box .button [type=button]{
+   width: 92%;
+   height: 7vh;
+   border-radius: 20px;
+   margin-top: 20px;
+   border: none;
+   background-color: blue;
+   color: white;
+}
+.right .box .forgot [type="button"]{
+   width: 92%;
+   height: 7vh;
+   border-radius: 20px;
+   margin-top: 20px;
+   border: none;
+   background-color: white;
+   color: black;
+}
+.right .box .forgot input[type="button"]:hover{
+   background-color: gainsboro;
+}
+.right .box .account input[type="button"]{
+   width: 92%;
+   height: 7vh;
+   border-radius: 20px;
+   margin-top: 30px;
+   border: 1px solid blue;
+   background-color: white;
+   color: blue;
+}
+.right .box .account input[type="button"]:hover{
+   background-color: gainsboro;
+}
+.right .box .meta{
+   width: 5vh;
+   height: 5vh;
+   position: fixed;
+   top: 80vh;
+   left: 67vw;
+}
+.right .box .meta img{
+   width: 100%;
+   height: 100%;
+}
+.right .meta2{
+   width: 1%;
+   height:1%;
+   position: fixed;
+   
+   top : 77%;
+   left: 71%;
+}
+
